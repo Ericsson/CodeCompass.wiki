@@ -25,7 +25,7 @@ Usages:
 *codechecker* – CodeChecker handling
 
 ## Getting Started
-1. Parse your source code and create the CodeCompass database. Follow the steps described [here](parse_project)
+1. Parse your source code and create the CodeCompass database. Follow the steps described [[here|How-to-parse-a-project]]
 2. Manage workspaces. Follow the steps described [here](manage_workspaces)
 3. Execute the Webserver that will serve your queries. Follow the steps described [here](start_webserver)
 4. Analyze code with CodeChecker. Follow the steps described [here](codechecker_to_project)
