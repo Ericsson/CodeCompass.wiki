@@ -1,0 +1,1 @@
+[[[https://raw.githubusercontent.com/Ericsson/codecompass/master/img/logo.jpg|alt="CodeCompass"|height=210px|width=210px]]](https://github.com/Ericsson/CodeCompass)
