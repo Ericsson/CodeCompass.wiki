@@ -1,0 +1,1 @@
+This page describes how you can use CodeCompass script file. 
