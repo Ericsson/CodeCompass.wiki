@@ -7,7 +7,7 @@ The parser can be started by using the CodeCompass.py with parse subcommand.
 * Make sure that PostgresSQL is configured and started. This is a short guide on [How To Set up PostgresSQL](setup_pgsql)
 * Create WORKDIR directory with write priviliges. All parselogs and the search index will be written into this directory. 
 
-# :bust_in_silhouette: Usage
+# :star: Usage
 
 ```
 CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
@@ -27,7 +27,7 @@ CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
 -l LOGFILE, --logfile LOGFILE       Path of the parse log which is used by the parser as input.
 ``` 
 
-## Additional parameters
+## :heavy_plus_sign: Additional parameters
 ```
 -h, --help                   Show this help message and exit 
 -f, --force                  If -l is given and the log file already exists or -b is given and the project directory
