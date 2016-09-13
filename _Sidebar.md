@@ -5,10 +5,10 @@
 ===============
 
 - [[Getting Started|Getting-Started]]
-- [[How To Parse A Project|How-To-Parse-A-Project]]
-- [[How To Manage Workspaces|How-To-Manage-Workspaces]]
-- [[How To Start CodeCompass Webserver|How-To-Start-CodeCompass-Webserver]]
-- [[How To Add CodeChecker To A Project|How-To-Add-CodeChecker-To-A-Project]]
+- [[Parse A Project|How-To-Parse-A-Project]]
+- [[Manage Workspaces|How-To-Manage-Workspaces]]
+- [[Start CodeCompass Webserver|How-To-Start-CodeCompass-Webserver]]
+- [[Add CodeChecker To A Project|How-To-Add-CodeChecker-To-A-Project]]
 
 :computer: Programmers' guides
 ===============
