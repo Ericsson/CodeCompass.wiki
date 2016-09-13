@@ -1,8 +1,8 @@
 We can analyze code by using the CodeCompass.py with codechecker parameter.
-# Prerequisites
+# :exclamation: Prerequisites
 * You must first parse your project first using CodeCompass parse command based on CodeCompass Parse Guide 
 
-# Usage:
+# :star: Usage:
 ```
 #set up the codechecker home directory variable
 export CODECHECKER_HOME=/path/to/Codechecker
@@ -14,13 +14,13 @@ CodeCompass codechecker [-h]  -w WORKDIR -n Name [-t THREAD]
 ```
 **Note:** If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
 
-# Required paramters:
+# :exclamation: Required paramters:
 ```
 -w WORKDIR, --workdir WORKDIR         Path of workspace directory of the projects in which config files are stored.  
 -n NAME, --name NAME                  Name of the project to check.
 ```
 
-# Additional parameters:
+# :heavy_plus_sign: Additional parameters:
 ```
 -h, --help                           Show this help message and exit 
 -t THREAD, --thread THREAD           Number of threads to run CodeChecker on. The default value is 4.
@@ -31,7 +31,7 @@ CodeCompass codechecker [-h]  -w WORKDIR -n Name [-t THREAD]
 --dbhost DBPASS                      Password file for the PgSQL server.
 ```
 
-# Usage Example:
+# :sparkles: Usage Example:
 ```
 export CODECHECKER_HOME=/path/to/Codechecker
 # Check helloworld project. We suppose that database is located on port "6250".
