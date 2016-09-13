@@ -1,5 +1,5 @@
 You can start the codecompass weserver by using the CodeCompass with server parameter.
-# Usage:
+# :star: Usage:
 ```
 CodeCompass.py server [-h]  -w WORKDIR [-p PORT] [-e EXTRA] [-s]
 		      [-c CHECKERPORT]
@@ -8,11 +8,11 @@ CodeCompass.py server [-h]  -w WORKDIR [-p PORT] [-e EXTRA] [-s]
 ```
 **Note**: If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
 
-# Required paramters:
+# :exclamation: Required paramters:
 ```
 -w WORKDIR, --workdir WORKDIR              Path of workspace directory of the projects in which config files are stored.  
 ```
-# Additional parameters:
+# :heavy_plus_sign: Additional parameters:
 ```
 -h, --help                                  Show this help message and exit 
 -p PORT, --port PORT                        Port number on which webserver listens. The default value is 8080.
@@ -28,7 +28,7 @@ CodeCompass.py server [-h]  -w WORKDIR [-p PORT] [-e EXTRA] [-s]
 --dbhost DBPASS                             Password file for the PgSQL server.
 ```
 
-# Usage Example:
+# :sparkles: Usage Example:
 ```
 # Start the server on port "6251". We suppose that database is located on port "6250".
 CodeCompass.py server -w /home/username/workdir/ -p 6251 --dbport 6250 --dbuser username
