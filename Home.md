@@ -1,6 +1,6 @@
 # The source-code navigator for programmers.
 
-## Features
+## :star: Features
 * User Friendly Web UI
 * Fast Navigation among source code elements.  
 * Many languages supported. 
@@ -9,13 +9,13 @@
 * Many Diagrams: Call Path, Inheritance, Aggregation, CodeBites, ...
 * Scalable. Quick Response time even for large (100Mb) source code base.
 
-## Try It Out Yourself!
+## :four_leaf_clover: Try It Out Yourself!
 We successfuly parsed many open source projects.
 - LLVM
 - Xerces
 - OpenLDAP
 
-## Requirements:
+## :exclamation: Requirements:
 - Firefox 4 and above
 - Chrome
 - IE above version 10
