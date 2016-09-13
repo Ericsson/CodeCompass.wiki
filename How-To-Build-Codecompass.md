@@ -1,7 +1,7 @@
-# Operating system
+# :computer: Operating system
 We build CodeCompass under Linux. It is recommended to use a 64-bit operating system.
 
-# Disk requirements
+# :exclamation: Disk requirements
 It is recommended to have at least 16-32 GB of free space and at least 2GB RAM before you begin for convenient work.
 
 
@@ -15,7 +15,7 @@ Disk space requirements of the CodeCompass build:
 
 (Plus additional space for parsed projects)
 
-# Dependencies
+# :exclamation: Dependencies
 The trunk should be built with specific versions of the libraries and tools it depends on. To ease the build process this environment can be obtained by the use of the build_deps script.
 ## Ubuntu
 Building the tools require a gcc compiler and the package called gcc-multilib in Debian based systems (e.g. Mint, Ubuntu). (Note that each gcc version has its own multilib package. If you have installed other version gcc packages and set a different version as default you may need to install gcc-X.Y-multilib package.) Similarly, the package python-dev should match the version installed in the system.
@@ -32,7 +32,7 @@ On openSUSE, you need some development tools (such as gcc) as well as the develo
 sudo zypper install make gcc glibc-devel-32bit python-devel zlib-devel patch libopenssl-devel subversion texinfo
 ```
 
-# Directory structure
+# :file_folder: Directory structure
 Inside the cc directory, you will see the following subdirectories at the end of the installation:
 ```
 cc
@@ -47,7 +47,7 @@ cc
 ```
 # Building dependencies and CodeCompass
 
-## Dependencies
+## :exclamation: Dependencies
 
 Use the following instructions to build the dependencies
 ```
@@ -64,7 +64,7 @@ CodeCompass/scripts/build_deps.sh
 This compiles all libraries used by our project and all tools required to compile our code into the CodeCompass-deps directory.
 
 Also creates a file named *env.sh* in the *CodeCompass-install* directory, that sets the compilation environment (compiler, include paths, library paths) and can be loaded using the source command.
-## CodeCompass
+## :zap: CodeCompass
 
 Use the following instructions to build CodeCompass
 ```
@@ -83,13 +83,13 @@ scripts/build_cc.sh -b -i -o -sqlite
 
 CodeCompass is built using autotools. *build_cc.sh* first runs *./autogen.sh* to initialize the autotools system, then it runs *./configure* to setup the build, then it builds CodeCompass using make, finally it creates an installation using make install.
 
-## Running CodeCompass tests
+## :white_check_mark: Running CodeCompass tests
 Use the check make target to run the tests. The result will be displayed. All tests should pass before you commit.
 ```
 make check
 ```
 
-# Development
+# :computer: Development
 After modifying some files, use simply make to rebuild:
 ```
 make
@@ -104,7 +104,7 @@ make install
 scripts/build_cc.sh --help
 ```
 
-# Tested on:
+# :heavy_check_mark: Tested on:
 * Ubuntu 12.04 (x86_64)
 * Ubuntu 14.04 (x86)
 * Ubuntu 14.04 (x86_64) 
