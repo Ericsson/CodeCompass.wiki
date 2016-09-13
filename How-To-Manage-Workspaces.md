@@ -1,5 +1,5 @@
 You can manage workspaces by using the CodeCompass.py with workspace parameter.
-#Usage:
+# :star: Usage:
 ```
 CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSPACE FILE | -i IMPORT)
 		     [--dbhost DBHOST] [--dbport DBPORT]
@@ -7,9 +7,9 @@ CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSP
 ```
 **Note**: If your database is not located on localhost or you need to specify authentication to your database server then use dbhost, dbport, dbuser and dbpass parameters.
 
-***!!!Warning!!!*** The *"rename"* and *"export"* operations currently don't rename and export the corresponding CodeChecker database if any.
+***!!!Warning!!!***  the *"rename"* and *"export"* operations currently don't rename and export the corresponding CodeChecker database if any.
 
-# Required paramters:
+# :exclamation: Required paramters:
 ```
 -w WORKDIR, --workdir WORKDIR                Path of workspace directory of the projects in which config files are stored. 
 -l, --list                                   List all workspaces.
@@ -19,7 +19,7 @@ CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSP
 -i IMPORT, --import IMPORT                   Import a workspace from a project.tar.gz file.
 ``` 
 
-# Additional parameters:
+# :heavy_plus_sign: Additional parameters:
 ```
 -h, --help             Show this help message and exit 
 --dbhost DBHOST        Address of the PgSQL server. The default value is  "localhost".
@@ -27,7 +27,7 @@ CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSP
 --dbhost DBUSER        User name for the PgSQL server. The default value is "postgres".
 --dbhost DBPASS        Password file for the PgSQL server.
 ```
-# Usage Example:
+# :sparkles: Usage Example:
 ```
 # list all workspaces
 CodeCompass.py workspace -w /home/username/workdir -l
