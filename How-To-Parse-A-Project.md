@@ -71,11 +71,11 @@ This command does the following
 
 # How to add CodeChecker
 
-There is a separate subcommand called *'codechecker'* to run CodeChecker on your parsing. Please follow the [CodeChecker Guide](codechecker_to_project)
+There is a separate subcommand called *'codechecker'* to run CodeChecker on your parsing. Please follow the [[CodeChecker Guide|How-To-Add-CodeChecker-To-A-Project]]
 # How to configure logger
 When you execute CodeCompass parse, it runs a builds the project and logs gcc, g++ and javac command execution. In case your compiler is called other than these you can configure the logging process. In case you compile an ANT or Maven based project you may need to edit the compilation files.
 
-You can configure the logging process as described the [LoggingConfiguration page](configuring_build_logging).
+You can configure the logging process as described the [[Logging Configuration page|Logging-Configuration]].
 
 # How to check parse results
 
