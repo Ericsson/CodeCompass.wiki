@@ -4,7 +4,7 @@ You can use the CodeCompass script in the CodeCompass/bin directory for parsing 
 The parser can be started by using the CodeCompass.py with parse subcommand.
 
 # :exclamation: Prerequisites
-* Make sure that PostgresSQL is configured and started. This is a short guide on [How To Set up PostgresSQL](setup_pgsql)
+* Make sure that PostgresSQL is configured and started. This is a short guide on [[How To Set up PostgresSQL|Setup-PostgreSQL]]
 * Create WORKDIR directory with write priviliges. All parselogs and the search index will be written into this directory. 
 
 # :star: Usage
