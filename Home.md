@@ -11,8 +11,12 @@
 
 ## Try It Out Yourself!
 We successfuly parsed many open source projects.
-Requirements:
-Firefox 4 and above
-Chrome
-IE above version 10
+- LLVM
+- Xerces
+- OpenLDAP
+
+## Requirements:
+- Firefox 4 and above
+- Chrome
+- IE above version 10
 
