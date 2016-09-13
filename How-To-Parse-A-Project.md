@@ -3,11 +3,11 @@ You can use the CodeCompass script in the CodeCompass/bin directory for parsing 
 
 The parser can be started by using the CodeCompass.py with parse subcommand.
 
-# Prerequisites
+# :exclamation: Prerequisites
 * Make sure that PostgresSQL is configured and started. This is a short guide on [How To Set up PostgresSQL](setup_pgsql)
 * Create WORKDIR directory with write priviliges. All parselogs and the search index will be written into this directory. 
 
-# Usage
+# :bust_in_silhouette: Usage
 
 ```
 CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
@@ -18,7 +18,7 @@ CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
 ```
 
 **Note**: If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
-## Required paramters
+## :exclamation: Required paramters
 ```
 -w WORKDIR, --workdir WORKDIR       Path of workspace directory of the projects in which config files are stored. 
 -n NAME, --name NAME                Project name to identify the project.
@@ -55,7 +55,7 @@ CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
 --dbhost DBPASS	             Password file for the PgSQL server.
 ```
 
-# Usage Example:
+# :sparkles: Usage Example:
 ```
 # Parse helloworld c++ project. We suppose that database is located on port 6250 on localhost:
 cd /home/username/hello_world
