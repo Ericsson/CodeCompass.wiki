@@ -22,7 +22,7 @@ Building the tools require a gcc compiler and the package called gcc-multilib in
 
 On a fresh install, the following command should install every necessary package:
 ```
-sudo apt-get install gcc-multilib g++-multilib python-dev zlib1g-dev libssl-dev subversion texinfo
+sudo apt-get install gcc-multilib g++-multilib python-dev zlib1g-dev libssl-dev texinfo
 ```
 
 ## openSUSE
