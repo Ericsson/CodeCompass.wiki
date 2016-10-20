@@ -77,8 +77,8 @@ source ../CodeCompass-install/env.sh
 
 # after the environment is loaded, your prompt will have (cc) prefix
 
-# build the CodeCompass with sqlite database engine (long, takes 20 mins on an average computer)
-scripts/build_cc.sh -b -i -o -sqlite
+# build the CodeCompass with pgsql database engine (long, takes 20 mins on an average computer)
+scripts/build_cc.sh -b -i -o
 ```
 
 CodeCompass is built using autotools. *build_cc.sh* first runs *./autogen.sh* to initialize the autotools system, then it runs *./configure* to setup the build, then it builds CodeCompass using make, finally it creates an installation using make install.
