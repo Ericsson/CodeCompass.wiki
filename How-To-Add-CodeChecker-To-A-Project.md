@@ -37,6 +37,5 @@ export CODECHECKER_HOME=/path/to/Codechecker
 # Check helloworld project. We suppose that database is located on port "6250".
 CodeCompass.py codechecker -w /home/username/workdir/ -n helloworld  --dbport 6250 --dbuser username
 
-If all goes well, codecompass will have a CodeChecker slider on the left that shows the bugs in your code.
-
 ```
+If all goes well, codecompass will have a CodeChecker slider on the left that shows the bugs in your code.
