@@ -1,10 +1,10 @@
-We can analyze code by using the CodeCompass.py with codechecker parameter.
+We can analyze code by using the CodeCompass with codechecker parameter.
 # :exclamation: Prerequisites
 * You must first parse your project first using CodeCompass parse command based on CodeCompass Parse Guide 
-
+*Download and install the CodeChecker tool https://github.com/Ericsson/codechecker
 # :star: Usage:
 ```
-#set up the codechecker home directory variable
+#set up the codechecker home directory variable to point to the root of your CodeChecker installation
 export CODECHECKER_HOME=/path/to/Codechecker
 
 CodeCompass codechecker [-h]  -w WORKDIR -n Name [-t THREAD]
@@ -36,4 +36,7 @@ CodeCompass codechecker [-h]  -w WORKDIR -n Name [-t THREAD]
 export CODECHECKER_HOME=/path/to/Codechecker
 # Check helloworld project. We suppose that database is located on port "6250".
 CodeCompass.py codechecker -w /home/username/workdir/ -n helloworld  --dbport 6250 --dbuser username
+
+If all goes well, codecompass will have a CodeChecker slider on the left that shows the bugs in your code.
+
 ```
