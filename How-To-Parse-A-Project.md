@@ -69,8 +69,9 @@ This command does the following
 * Logs are written into the *{workdir}/helloworld* directory.
 * where *{workdir}* is */home/username/workdir*
 
-# How to add CodeChecker
+# How to add CodeChecker (to show clang static analyzer and clang tidy warnings)
 
+CodeCompass can show C/C++ bugs detected by the CodeChecker tool (https://github.com/Ericsson/codechecker).
 There is a separate subcommand called *'codechecker'* to run CodeChecker on your parsing. Please follow the [[CodeChecker Guide|How-To-Add-CodeChecker-To-A-Project]]
 # How to configure logger
 When you execute CodeCompass parse, it runs a builds the project and logs gcc, g++ and javac command execution. In case your compiler is called other than these you can configure the logging process. In case you compile an ANT or Maven based project you may need to edit the compilation files.
