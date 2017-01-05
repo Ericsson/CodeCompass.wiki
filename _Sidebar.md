@@ -1,4 +1,4 @@
-[[[https://raw.githubusercontent.com/Ericsson/codecompass/master/img/logo.jpg|alt="CodeCompass"|height=210px|width=210px]]](https://github.com/Ericsson/CodeCompass)
+[[[https://raw.githubusercontent.com/Ericsson/codecompass/master/webgui/images/logo.png|alt="CodeCompass"|height=210px|width=210px]]](https://github.com/Ericsson/CodeCompass)
 
 
 :notebook: Users'Guides
