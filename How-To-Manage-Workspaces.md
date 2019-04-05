@@ -1,4 +1,9 @@
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The usage guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/usage.md).
+***
+
 You can manage workspaces by using the CodeCompass.py with workspace parameter.
+
 # :star: Usage:
 ```
 CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSPACE FILE | -i IMPORT)
@@ -9,7 +14,7 @@ CodeCompass.py workspace [-h]  -w WORKDIR (-l | -d NAME | -r FROM TO | -e WORKSP
 
 ***!!!Warning!!!***  the *"rename"* and *"export"* operations currently don't rename and export the corresponding CodeChecker database if any.
 
-# :exclamation: Required paramters:
+# :exclamation: Required parameters:
 ```
 -w WORKDIR, --workdir WORKDIR                Path of workspace directory of the projects in which config files are stored. 
 -l, --list                                   List all workspaces.
