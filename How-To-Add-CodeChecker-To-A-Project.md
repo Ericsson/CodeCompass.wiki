@@ -1,4 +1,9 @@
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The usage guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/usage.md).
+***
+
 We can analyze code by using the CodeCompass with codechecker parameter.
+
 # :exclamation: Prerequisites
 * You must first parse your project first using CodeCompass parse command based on CodeCompass Parse Guide 
 *Download and install the CodeChecker tool https://github.com/Ericsson/codechecker
@@ -14,7 +19,7 @@ CodeCompass codechecker [-h]  -w WORKDIR -n Name [-t THREAD]
 ```
 **Note:** If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
 
-# :exclamation: Required paramters:
+# :exclamation: Required parameters:
 ```
 -w WORKDIR, --workdir WORKDIR         Path of workspace directory of the projects in which config files are stored.  
 -n NAME, --name NAME                  Name of the project to check.
