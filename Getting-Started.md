@@ -1,4 +1,8 @@
-This page describes how you can use CodeCompass script file
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The usage guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/usage.md).
+***
+
+This page describes how you can use CodeCompass script file.
 
 ## Introduction
 
