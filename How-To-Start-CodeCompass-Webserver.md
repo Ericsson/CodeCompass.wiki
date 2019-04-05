@@ -1,4 +1,9 @@
-You can start the codecompass weserver by using the CodeCompass with server parameter.
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The usage guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/usage.md).
+***
+
+You can start the codecompass webserver by using the CodeCompass with server parameter.
+
 # :star: Usage:
 ```
 CodeCompass.py server [-h]  -w WORKDIR [-p PORT] [-e EXTRA] [-s]
@@ -8,7 +13,7 @@ CodeCompass.py server [-h]  -w WORKDIR [-p PORT] [-e EXTRA] [-s]
 ```
 **Note**: If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
 
-# :exclamation: Required paramters:
+# :exclamation: Required parameters:
 ```
 -w WORKDIR, --workdir WORKDIR              Path of workspace directory of the projects in which config files are stored.  
 ```
