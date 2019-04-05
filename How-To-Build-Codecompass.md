@@ -1,3 +1,6 @@
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The developers' guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/deps.md).
+
 # :computer: Operating system
 We build CodeCompass under Linux. It is recommended to use a 64-bit operating system.
 
