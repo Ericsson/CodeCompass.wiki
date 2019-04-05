@@ -1,3 +1,6 @@
+:warning: **Attention:** You are reading the documentation for the last stable version *Earhart*.  
+The usage guide for the development version *Flash* is located [here](/Ericsson/CodeCompass/blob/master/doc/usage.md).
+
 # Introduction
 You can use the CodeCompass script in the CodeCompass/bin directory for parsing and starting the webserver.
 
@@ -18,7 +21,8 @@ CodeCompass parse [-h]  -w WORKDIR -n NAME (-b BUILD | -l LOGFILE)
 ```
 
 **Note**: If your database is not located on localhost or you need to specify authentication to your database server then use *dbhost*, *dbport*, *dbuser* and *dbpass* parameters.
-## :exclamation: Required paramters
+
+## :exclamation: Required parameters
 ```
 -w WORKDIR, --workdir WORKDIR       Path of workspace directory of the projects in which config files are stored. 
 -n NAME, --name NAME                Project name to identify the project.
